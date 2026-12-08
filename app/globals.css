@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html {
+  scroll-behavior: smooth;
+}
+.hero-section {
+
+}
+.hero-section span {
+  color: #EE604C;
+  font-weight: bold;
+}
+.answer p {
+  padding: 5px 0px;
+}
+.answer ul {
+  padding: 5px 10px 10px 15px;
+}
+.answer ul li {
+  position: relative;
+  padding-top: 5px;
+}
+.answer ul li::after {
+  content: '';
+  width: 4px;
+  height: 4px;
+  background-color: red;
+  border-radius: 100%;
+  position: absolute;
+  left: -9px;
+  top: 17px;
+}
+.answer span {
+  font-weight: bold;
+}
+.answer  a {
+  text-decoration: underline;
+  color: #EE604C;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.AccordionChevron {
+  transition: transform 300ms;
+}
+.AccordionRoot {
+  padding: 40px;
+}
+
+.AccordionTrigger {
+  padding: 10px 20px 0px 0px;
+}
+.AccordionContent {
+  padding: 10px 20px;
+  border-left: 3px solid black;
+}
+.AccordionTrigger[data-state="open"] > .AccordionChevron {
+  transform: rotate(180deg);
+}

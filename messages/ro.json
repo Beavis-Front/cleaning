@@ -1,0 +1,60 @@
+{
+  "LocaleSwitcher": {
+    "label": "Selectați limba",
+    "locale": "{locale, select, ro {RO} other {RU}}"
+  },
+  "Navigation": {
+    "Intro": "Despre noi",
+    "FAQ": "Întrebări frecvente"
+  },
+  "Intro": {
+    "title": "Curățenia scărilor",
+    "description": "Curățăm scările din Chișinău din <strong>2015</strong>. Mulți locuitori ai Chișinăului și un număr mare de apartamente folosesc serviciile noastre. Datorită experienței noastre și optimizării continue a proceselor, oferim o calitate excelentă la un preț accesibil.",
+    "call-me": "Contactați-ne"
+  },
+  "FAQ": {
+    "title": "Întrebări frecvente",
+    "answer1": {
+      "title": "Ce include curățenia scării?",
+      "text": "Pachetul standard de servicii de curățenie pentru zonele comune include curățenia săptămânală a scării, care cuprinde:<ul><li>măturarea și spălarea treptelor și a palierei</li><li>ștergerea de praf a cutiilor poștale, balustradelor și pervazurilor</li><li>ștergerea ușii de intrare a scării</li><li>curățarea liftului</li></ul><p>La cererea clientului, frecvența curățeniei și volumul serviciilor pot fi modificate. De exemplu, dacă în scara dvs. sunt multe apartamente, se poate adăuga o curățenie suplimentară a etajului întâi și a liftului. Astfel, curățenia principală a întregii scări va fi efectuată vinerea, iar curățenia suplimentară a etajului întâi și a liftului - marțea.</p>"
+    },
+    "answer2": {
+      "title": "Cât costă curățenia scării?",
+      "text": "<p>Prețul pentru curățenie pe apartament variază de la <span>45</span> până la <span>80 de lei</span>. Prețul depinde de frecvența și volumul serviciilor, precum și de parametrii scării.</p>"
+    },
+    "answer3": {
+      "title": "Vreau curățenie în scara mea. Ce trebuie să fac?",
+      "text": "<p>Dacă în blocul dvs. există o asociație a locatarilor (ACC), trebuie să contactați președintele/administratorul cu propunerea de a încheia un contract de curățenie. Contractul va fi încheiat între asociație și DOM SERVICE group, iar acest serviciu va fi inclus în factura obișnuită de servicii comunale.</p><p>Dacă sunteți administrator sau președinte al ACC, contactați-ne la telefon <a href=`tel:078757871`>078757871</a>. Managerul nostru vă va propune un timp pentru a inspecta complexul dvs. rezidențial și va pregăti o ofertă comercială în termen de o zi lucrătoare după inspecție.</p><p>Dacă în blocul dvs. nu există o asociație, pentru încheierea contractului este necesar acordul a cel puțin 51% dintre apartamente. Contactați-ne la numărul <a href=`tel:078757871`>078757871</a> și consultantul nostru vă va răspunde la întrebări și vă va ajuta să organizați procesul de colectare a semnăturilor și de încheiere a contractelor. În acest caz, plata pentru serviciu se poate face prin facturi care vor fi trimise la cutia dvs. poștală sau pe e-mail. Plata poate fi efectuată la oficiile poștale, bănci, prin terminal sau cu aplicația mobilă a băncii dvs.</p>"
+    },
+    "answer4": {
+      "title": "Reduceri pentru pensionari",
+      "text": "<p>Oferim condiții preferențiale pentru pensionari. Pentru a beneficia de reducere, trebuie să trimiteți pe <strong>Viber</strong> <a href=`viber://chat?number=078488624`>078488624</a> sau pe <strong>email</strong> <a href=`mailto:domservcie.md@gmail.com`>domservcie.md@gmail.com</a> o copie a documentului care confirmă rezidența la adresa indicată, precum și o copie a legitimației de pensionar.</p>"
+    },
+    "answer5": {
+      "title": "Am nevoie de ajutor și consultanță",
+      "text": "<p>Dacă doriți să primiți consultanță și ajutorul consultantului nostru pentru întrebări legate de curățenia scării, contactați-ne la telefon <a href=`tel:078757871`>078757871</a>.</p>"
+    },
+    "answer6": {
+      "title": "Opinii și sugestii",
+      "text": "<p>Dacă aveți opinii despre curățenie sau sugestii, scrieți-ne pe email <a href='mailto:domservcie.md@gmail.com'>domservcie.md@gmail.com</a>, <strong>Viber</strong> <a href=`viber://chat?number=078488624`>078488624</a> sau contactați un operator la numărul <a href='tel:078757871'>078757871</a>.</p>"
+    }
+  },
+  "Services": {
+    "title": "Curățenia scării dvs. înseamnă",
+    "service1": {
+      "title": "Un aspect plăcut și o satisfacție estetică."
+    },
+    "service2": {
+      "title": "Sănătatea familiei dvs. La revedere, murdărie și praf."
+    },
+    "service3": {
+      "title": "O bună dispoziție atunci când plecați de acasă și vă întoarceți"
+    }
+  },
+  "Contact": {
+    "title": "Contacte",
+    "contactTitle": "Contactele noastre",
+    "contactSubtitle": "Contactați-ne",
+    "sendMessage": "Trimiteți mesajul"
+  }
+}

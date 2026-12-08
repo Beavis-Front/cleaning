@@ -1,0 +1,41 @@
+{
+  "LocaleSwitcher": {
+    "label": "Select Language",
+    "locale": "{locale, select, ro {RO} en {EN} other {RU}}"
+  },
+  "Navigation": {
+    "Intro": "About Us",
+    "FAQ": "FAQ"
+  },
+  "Intro": {
+    "title": "Stairwell Cleaning",
+    "description": "We have been cleaning stairwells in Chisinau since 2015. Over 200,000 residents and 80,000 apartments use our services. With our experience and continuous process optimization, we offer excellent quality at an affordable price."
+  },
+  "FAQ": {
+    "title": "Frequently Asked Questions",
+    "answer1": {
+      "title": "What does stairwell cleaning include?",
+      "text": "The standard package for cleaning common areas includes weekly stairwell cleaning, which includes:<ul><li>sweeping and mopping stairways and landings</li><li>dusting mailboxes, railings, and window sills</li><li>cleaning the entrance door to the stairwell</li><li>elevator cleaning</li></ul><p>At the client's request, the frequency and scope of services can be adjusted. For example, if your stairwell has many apartments, additional cleaning of the ground floor and elevator can be added. Thus, the main cleaning of the entire stairwell will be performed on Fridays, while the additional cleaning of the ground floor and elevator will be on Tuesdays.</p>"
+    },
+    "answer2": {
+      "title": "How much does stairwell cleaning cost?",
+      "text": "<p>The cost per apartment is between 45 and 80 lei. The price depends on the frequency and scope of services, as well as the stairwell's specifications.</p>"
+    },
+    "answer3": {
+      "title": "I want my stairwell to be cleaned. What should I do?",
+      "text": "<p>If your building has a tenants' association (ACC), you need to contact the president/administrator to propose a cleaning contract. The contract will be made between the association and DOM SERVICE group, and this service will be included in the regular utility bill.</p><p>If you are the administrator or president of the association, contact us at <a href=`tel:078757871`>078757871</a>. Our manager will schedule an inspection of your residential complex and, within one business day after the inspection, prepare a commercial proposal.</p><p>If your building does not have an association, you will need the consent of at least 51% of the apartments to conclude a contract. Contact us at <a href=`tel:078757871`>078757871</a>, and our consultant will answer your questions and help organize the process of collecting signatures and concluding contracts. In this case, the service can be paid for through invoices that will be sent to your mailbox or email. Payment can be made at post offices, banks, terminals, or via your bank's mobile application.</p>"
+    },
+    "answer4": {
+      "title": "Discounts for pensioners?",
+      "text": "<p>We offer preferential conditions for pensioners. To receive a discount, please send a copy of the document confirming residence at the specified address and a copy of your pensioner's card via <strong>Viber</strong> to <a href=`viber://chat?number=078488624`>078488624</a> or <strong>email</strong> at <a href=`mailto:domservcie.md@gmail.com`>domservcie.md@gmail.com</a>.</p>"
+    },
+    "answer5": {
+      "title": "I need help and consultation",
+      "text": "<p>If you would like to receive consultation and assistance from our consultant regarding stairwell cleaning, please contact us at <a href=`tel:078757871`>078757871</a>.</p>"
+    },
+    "answer6": {
+      "title": "Feedback and suggestions",
+      "text": "<p>If you have feedback or suggestions about the cleaning service, please write to us at <a href='mailto:domservcie.md@gmail.com'>domservcie.md@gmail.com</a>, on Viber at 078488624, or contact the operator at <a href='tel:078757871'>078757871</a>.</p>"
+    }
+  }
+}
